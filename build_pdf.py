@@ -77,7 +77,7 @@ print(f'HTML: {len(html):,} chars, {imgs} images (base64-embedded)')
 
 subprocess.run(['/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
     '--headless','--disable-gpu','--no-sandbox',
-    f'--print-to-pdf={BASE}/ProgramFlow_ODE_paper.pdf',
+    f'--print-to-pdf={BASE}/paper.pdf',
     '--no-pdf-header-footer','--virtual-time-budget=20000',
     f'file://{BASE}/paper_final.html'], capture_output=True, timeout=60)
 
