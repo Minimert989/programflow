@@ -281,7 +281,7 @@ A result passes the control only if real EMT programs produce qualitatively diff
 
 ### 4.8 Data and Code Availability
 
-All datasets are publicly available from NCBI GEO: GSE213753 (MCF10A TGF-β dose-response scRNA-seq, Paul & Emili, 2022), GSE200981 (MCF10A TGF-β time-course scRNA-seq, Deshmukh et al., subseries of GSE194019/PAMAF), GSE147405 (A549 TGFβ + kinase inhibitor scRNA-seq, Cook & Vanderhyden, 2020), GSE114397 (HMLE TGFβ/ZEB1 scRNA-seq, van Dijk et al., 2018), GSE69667 (A549 TGF-β bulk RNA-seq), GSE17708 (A549 TGF-β bulk microarray), GSE112797 (NMuMG TGF-β bulk RNA-seq). Processed program scores, per-cell metadata, the GBC-to-dose mapping table, and analysis scripts are available at https://github.com/minwooryu/programflow.
+All datasets are publicly available from NCBI GEO: GSE213753 (MCF10A TGF-β dose-response scRNA-seq, Paul & Emili, 2022), GSE200981 (MCF10A TGF-β time-course scRNA-seq, Deshmukh et al., subseries of GSE194019/PAMAF), GSE147405 (A549 TGFβ + kinase inhibitor scRNA-seq, Cook & Vanderhyden, 2020), GSE114397 (HMLE TGFβ/ZEB1 scRNA-seq, van Dijk et al., 2018), GSE69667 (A549 TGF-β bulk RNA-seq), GSE17708 (A549 TGF-β bulk microarray), GSE112797 (NMuMG TGF-β bulk RNA-seq). Processed program scores, per-cell metadata, the GBC-to-dose mapping table, and analysis scripts are available at https://github.com/Minimert989/programflow.
 
 ---
 
