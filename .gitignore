@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.hermes/
+runs/
+data/
+data_*/
+*.tar
+*.tar.gz
+paper_final.html
+.venv/
+*.egg-info/

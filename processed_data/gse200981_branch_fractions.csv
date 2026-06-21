@@ -1,0 +1,9 @@
+time_label,total_cells,low_emt_count,low_emt_pct,partial_emt_count,partial_emt_pct,high_emt_count,high_emt_pct
+Untreated_Control,383,116,30.29,254,66.32,13,3.39
+TGF_4_hours,240,56,23.33,164,68.33,20,8.33
+TGF_day_1,259,39,15.06,158,61.0,62,23.94
+TGF_day_3,207,56,27.05,102,49.28,49,23.67
+TGF_day_4,268,61,22.76,138,51.49,69,25.75
+TGF_day_5,241,46,19.09,112,46.47,83,34.44
+TGF_day_6,271,49,18.08,126,46.49,96,35.42
+TGF_day_8,256,27,10.55,154,60.16,75,29.3
